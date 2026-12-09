@@ -13,7 +13,6 @@ A timeless, UX-first, flat-first design system for durable web applications. UX 
 ## Files
 
 - `DESIGN.md`: the full specification. Colors, typography, spacing, elevation, shapes, motion, voice, navigation, buttons, charts, layout patterns, and components.
-- `components/`: HTML sticker sheets referenced by `DESIGN.md` (button, input field, table, tabs, typography). These files are not in this folder yet.
 
 ## License
 
